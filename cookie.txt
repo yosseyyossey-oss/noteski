@@ -24,7 +24,7 @@
     "value": "c99a680a631db4a6fd70d4c5b87f46dd",
     "domain": ".note.com",
     "path": "/",
-    "expires": 1803788109.061939,
+    "expires": 1803791707.701437,
     "httpOnly": true,
     "secure": true,
     "sameSite": "Lax"
@@ -71,17 +71,17 @@
   },
   {
     "name": "note_gql_auth_token",
-    "value": "eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJub3RlLmNvbSIsInN1YiI6IjVmNGY3MTA2ZDZiOTVhMzgzYzdiNzk3NTRhNTAxYzUwIiwiaWF0IjoxNzk1OTI1NjU1LCJleHAiOjE3OTU5Mjc0NTUsImNkIjpmYWxzZSwiZ3UiOmZhbHNlLCJzaWQiOiJfX05PTkVfXyJ9.TnvUd4XtxBgFONo8Xjl2qqfVgbewmpeTtJTzdH0OqMVdOFYYYtCENM60YPIs8c993Nc-8L90apir0bZXQM2g0uQbgE10ePSnvTi24pE445IuAfOXyN8ATybo_42OI1CCdNvwqaouJrHwvArZYAupf4VDBMk51jRrXa52Y0q1YvO5b-UMeyrb4cdwXnaOgBtvBhK-9SDrin9V1ClI0rDQrt_QSx6KymbQyL2KuE6Ss3NwDjwdz2YlNjgfR3kGPBtYNOkEmnhnJSknYVXLA_lnsC0mUq_LdDSVZdj6LPfKDNIkXY_lmCcQiBByMc1oSuGeXNwHum8TrPRRc8R3KvojeQ",
+    "value": "eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJub3RlLmNvbSIsInN1YiI6IjVmNGY3MTA2ZDZiOTVhMzgzYzdiNzk3NTRhNTAxYzUwIiwiaWF0IjoxNzk1OTI5MjU1LCJleHAiOjE3OTU5MzEwNTUsImNkIjpmYWxzZSwiZ3UiOmZhbHNlLCJzaWQiOiJfX05PTkVfXyJ9.WMpVmrv0c2Bgv1cQR3lI7pyhFpMYahYpYi6ysbcIkumJAxgysZ01DjVaxhsRM5Teok6I_mRTzVnv3JKevyvkj3rrx9RPP0ngbKOubWjYYDOTL48Eo5E3-_b2alpi5LhjFJ8ICLvN5xkL49j2hMya6blaHdh2nz2Oc8d6hVKydLSbyC7N5Gz6AFU7qXQRPSq9LHr66jKiXCX8X_lV0j_2u6AJcGMi5C8sa-FrZ0rKhmDY8tOhg4gsvq8oHB1m5lxZ5kCoKgV0cGxdtDTajY-SER0zpUUSBsVpwzFjLTTOUNkyUqPpoYI3R_-q9yUUfWUHeT8nTDICXUqEYRKeH9J_OQ",
     "domain": ".note.com",
     "path": "/",
-    "expires": 1795927455.903122,
+    "expires": 1795931055.087596,
     "httpOnly": false,
     "secure": true,
     "sameSite": "Lax"
   },
   {
     "name": "_vid_v1",
-    "value": "6c9d7a703702ed238fcdb490fa4fa23d",
+    "value": "d3810db3705fb61b61b4f653311837b2",
     "domain": "note.com",
     "path": "/",
     "expires": -1,
@@ -91,20 +91,20 @@
   },
   {
     "name": "_vid_v2",
-    "value": "6c9d7a703702ed238fcdb490fa4fa23d",
+    "value": "d3810db3705fb61b61b4f653311837b2",
     "domain": ".note.com",
     "path": "/",
-    "expires": 1795927456,
+    "expires": 1795931055,
     "httpOnly": false,
     "secure": false,
     "sameSite": "Lax"
   },
   {
     "name": "_vid_v2_issued_at",
-    "value": "1795925656858",
+    "value": "1795929255777",
     "domain": ".note.com",
     "path": "/",
-    "expires": 1795927456,
+    "expires": 1795931055,
     "httpOnly": false,
     "secure": false,
     "sameSite": "Lax"
