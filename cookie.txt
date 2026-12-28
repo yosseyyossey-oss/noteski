@@ -24,7 +24,7 @@
     "value": "c99a680a631db4a6fd70d4c5b87f46dd",
     "domain": ".note.com",
     "path": "/",
-    "expires": 1806210914.400058,
+    "expires": 1806214503.129674,
     "httpOnly": true,
     "secure": true,
     "sameSite": "Lax"
@@ -71,17 +71,17 @@
   },
   {
     "name": "note_gql_auth_token",
-    "value": "eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJub3RlLmNvbSIsInN1YiI6IjVmNGY3MTA2ZDZiOTVhMzgzYzdiNzk3NTRhNTAxYzUwIiwiaWF0IjoxNzk4NDM0ODU5LCJleHAiOjE3OTg0MzY2NTksImNkIjpmYWxzZSwiZ3UiOmZhbHNlLCJzaWQiOiJfX05PTkVfXyJ9.Tllv5J1JRGVIDRiViGGgV4ppSjuqz_9h8UKGapH4pu4DOKn8fZvt1wmgg6wrgSD9oa3-iE5RSfm2Ziz7VZZLkUWqoxjiQyLKyt7WROIQlUNISXcZMosLdqY65Debpu9ZLuKRw5fMNnP4eLH3m-Kshra8Hd2H7HXFQ__q0DtfQPrpUwv-oIP8MhMUP6n-4gJjCPssATaMNSbg9TH7NlGUYeH3eOsntOB6HHZJsGPaZuzsMuPgwlT0o8qYBMr3wUsoDlfKy7qyBnLHIoJz9B1gCIlEsmWwgytdLYLHwJ6NQAytYs6xj_jyZzXqNvVd7GzuIbgXvExOfbe3iA-3gqNizA",
+    "value": "eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJub3RlLmNvbSIsInN1YiI6IjVmNGY3MTA2ZDZiOTVhMzgzYzdiNzk3NTRhNTAxYzUwIiwiaWF0IjoxNzk4NDM4NDUzLCJleHAiOjE3OTg0NDAyNTMsImNkIjpmYWxzZSwiZ3UiOmZhbHNlLCJzaWQiOiJfX05PTkVfXyJ9.K8M9JWXM466S6m4UsEHMM6wSDUjndl_QhrlxEg8gl2yKF4cRZ1U8-xscsLzbAVYdTEIzx53AnOETYudbvHmvIu4xewNQ3DonU5yZRBJ_YLYTogp2LDBrUMwkQqSTL-h7ptery2WujswvEr1yP7nUAc-ZWbL_kcGbAjYT2AGF0MDHnSPJPwygI1Msir1zsiaepHjSx8nkGOgiK8xL1_N85Q4AMEvotkgZkW8d6DCDiNy60LEGLBjPCUdekcgiqsbUyPYTrP-QLX7NUfWcWOy-ASJ9ou_WC9eTkzLcmPOY-9ylIor5Rfwt3mxRL_iFiE7SjCN3b49eCYOkPUR-9eCOhg",
     "domain": ".note.com",
     "path": "/",
-    "expires": 1798436659.435845,
+    "expires": 1798440253.637114,
     "httpOnly": false,
     "secure": true,
     "sameSite": "Lax"
   },
   {
     "name": "_vid_v1",
-    "value": "b3e7839f6f182669f15833f8d195ff1a",
+    "value": "2521a24ada3884f544be874f6b139da8",
     "domain": "note.com",
     "path": "/",
     "expires": -1,
@@ -91,30 +91,30 @@
   },
   {
     "name": "_vid_v2",
-    "value": "b3e7839f6f182669f15833f8d195ff1a",
+    "value": "2521a24ada3884f544be874f6b139da8",
     "domain": ".note.com",
     "path": "/",
-    "expires": 1798436660,
+    "expires": 1798440254,
     "httpOnly": false,
     "secure": false,
     "sameSite": "Lax"
   },
   {
     "name": "_vid_v2_issued_at",
-    "value": "1798434860457",
+    "value": "1798438454426",
     "domain": ".note.com",
     "path": "/",
-    "expires": 1798436660,
+    "expires": 1798440254,
     "httpOnly": false,
     "secure": false,
     "sameSite": "Lax"
   },
   {
     "name": "aws-waf-token",
-    "value": "fbf45ef9-c798-4c00-9ae2-856444f28d9d:MAoAomRqNuJkEQAA:ZxGsOTsFPXeTylnfZ/F7wm5uAkDIwWaqxQjnWKwXJGmUj42stm1nYXeHS4PAUMjwGUgZ9JrjAkrAicI/DcmihOirC79+ndHhbTvcpKsXv+bghnaD0Fk+SfewypyTuhOJBLeCXo0t7l6xeY2r/hNSQ/dL4kuorYuMiOWb/7c99/2W584ZXio61P3fBw0H8V8MEa70pVTc7+5aJa2Ath+4l0d4jAMMjDw9ZXmMyIbagNfCpKE2A1ou/mVerPZXAVS8XcA5qf7bDPfI7hYbdF8y0NBWDHYtZOxI+amBuynZZaeIggE14t/4025mhwgkQqNO+dXygXfncV9glS+KfjPxtkt9/OSvigc/6sT4Q2ZI1pWdKenXoGK6R3IoPASU4r8SqfyNu7V53awTpefZbyhRBpHX",
+    "value": "821bb25b-7ff3-4db7-84c1-fc4a96237345:EgoAckELAMrvGgAA:J5wOg9PvYcCgGDR7AsWvSsGPSf+yY7Opc2uMyNKS7B/EaaDlZ5Z/LHH6I1529Lsi9pDENx2Der2wXQxqs/+ZRHkxA0A9XzXAPrs9EBYkWlqAk7nGvsebHH2AldqVqLmldShFFZF2ygcgWN2vxbrPiv5GEu32V32dcoU+zcb5v4LSAk5Yk2yWmVEXfAvUTChPMmhlxu5mPiS8823ZtQ2vqZVW0ihKAsy3jt3coUfr0iOtKq8WWEUWcZUpwUTD+I0P2S7kZvk+f3Eh/OCdP9po7D9Ok2bfJ1PVVPpHgkGDjNR4zw1FKBBTeN8ChKfW8lZ8McTjcOGnQcbZeVIx7BRR47sSIzYsDK+0hMuMNPxM6m/l2GmxYszVKZbn4H5MzX93agMOQ9BKLw==",
     "domain": ".note.com",
     "path": "/",
-    "expires": 1798780516,
+    "expires": 1798784077,
     "httpOnly": false,
     "secure": true,
     "sameSite": "Lax"
